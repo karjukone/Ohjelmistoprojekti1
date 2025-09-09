@@ -4,6 +4,7 @@
     <modules>
       <module fileurl="file://$PROJECT_DIR$/Ohjelmistoprojekti.iml" filepath="$PROJECT_DIR$/Ohjelmistoprojekti.iml" />
       <module fileurl="file://$PROJECT_DIR$/Orientaatio1/Orientaatio1.iml" filepath="$PROJECT_DIR$/Orientaatio1/Orientaatio1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Orientaatio2/Orientaatio2.iml" filepath="$PROJECT_DIR$/Orientaatio2/Orientaatio2.iml" />
       <module fileurl="file://$PROJECT_DIR$/Orientaatio1/Task3/Task3.iml" filepath="$PROJECT_DIR$/Orientaatio1/Task3/Task3.iml" />
       <module fileurl="file://$PROJECT_DIR$/Orientaatio1/Task4/Task4.iml" filepath="$PROJECT_DIR$/Orientaatio1/Task4/Task4.iml" />
       <module fileurl="file://$PROJECT_DIR$/Orientaatio1/Task5/Task5.iml" filepath="$PROJECT_DIR$/Orientaatio1/Task5/Task5.iml" />
