@@ -19,7 +19,6 @@ class Customer {
         return startTime;
     }
 
-
     public long getEndTime() {
         return endTime;
     }
